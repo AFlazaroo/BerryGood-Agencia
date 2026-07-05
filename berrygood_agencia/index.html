@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Básico y Avanzado -->
+    <title>BerryGood Agencia – Growth Marketing Científico, Desarrollo Web y Automatización IA</title>
+    <meta name="description" content="BerryGood Agencia: Líderes en Growth Marketing Científico y Automatización de Procesos con IA en Bogotá, Colombia. Creamos activos digitales de alta conversión y SEO local.">
+    <meta name="keywords" content="growth marketing bogota, agencia digital colombia, desarrollo web bogota, automatizacion procesos, marketing cientifico, seo bogota, consultoria seo colombia">
+    <link rel="canonical" href="https://berrygood.agencia/" />
+
+    <!-- Open Graph / Redes Sociales (SEO Social) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="BerryGood Agencia – Growth Marketing Científico y Automatización IA">
+    <meta property="og:description" content="Basados en Lean Startup, optimización del CAC y automatización de marketing con IA para PYMEs en Bogotá y Colombia.">
+    <meta property="og:url" content="https://berrygood.agencia/">
+    <meta property="og:image" content="https://berrygood.agencia/assets/og-image.jpg">
+    <meta property="og:site_name" content="BerryGood Agencia">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Archivo CSS principal -->
+    <link rel="stylesheet" href="index.css">
+
+    <!-- ==========================================
+         SCHEMA ORG JSON-LD (SEO TÉCNICO AVANZADO 2026)
+         ========================================== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "BerryGood Agencia",
+      "image": "https://berrygood.agencia/assets/og-image.jpg",
+      "@id": "https://berrygood.agencia/#agency",
+      "url": "https://berrygood.agencia/",
+      "telephone": "+573124567890",
+      "priceRange": "$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Calle 93 # 12 - 45, Usaquén",
+        "addressLocality": "Bogotá",
+        "addressRegion": "Cundinamarca",
+        "postalCode": "110111",
+        "addressCountry": "CO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 4.6768,
+        "longitude": -74.0483
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/berrygood-agencia",
+        "https://www.instagram.com/berrygood_agencia"
+      ],
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Bogotá"
+        },
+        {
+          "@type": "Country",
+          "name": "Colombia"
+        }
+      ],
+      "description": "Agencia especializada en Growth Marketing Científico, Lean Startup, ingeniería web, automatización de marketing y posicionamiento orgánico SEO en Bogotá, Colombia."
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{
+        "@type": "Question",
+        "name": "¿Cuánto tiempo toma ver resultados con la estrategia SEO?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El SEO es una estrategia a mediano plazo. Por lo general, nuestros clientes comienzan a experimentar un aumento sostenido en el tráfico orgánico local de Bogotá y mejores posiciones en palabras clave competitivas entre las semanas 8 y 12. No obstante, las mejoras técnicas de velocidad y UX dan frutos de conversión desde el primer día."
+        }
+      }, {
+        "@type": "Question",
+        "name": "¿Tengo control y propiedad sobre los desarrollos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "¡Absolutamente! En BerryGood Agencia creemos en la propiedad del cliente. Una vez completado el proyecto y liquidados los montos, te entregamos acceso total, dominios, hosting y base de datos. No te atamos con mensualidades forzosas."
+        }
+      }, {
+        "@type": "Question",
+        "name": "¿Cómo funciona el bot de automatización de WhatsApp?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El bot se conecta de forma oficial a la API de WhatsApp Cloud. Se entrena con la información exacta de tus servicios y precios. Cuando entra un prospecto interesado, el bot califica la intención de compra, le da respuestas precisas, le pide sus datos y, si está calificado, lo asigna al pipeline de tu CRM local notificándote de inmediato."
+        }
+      }]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- ==========================================
+         HEADER / NAVEGACIÓN
+         ========================================== -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+                <span class="logo-text">BerryGood <span class="logo-accent">Agencia</span></span>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <a href="#services" class="nav-link">Servicios</a>
+                <a href="#methodology" class="nav-link">Metodología</a>
+                <a href="#team" class="nav-link">Nuestro Equipo</a>
+                <a href="#cases" class="nav-link">Casos</a>
+                <a href="#faq" class="nav-link">Preguntas</a>
+                <a href="#contact" class="nav-btn-mobile">Contacto</a>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#contact" class="cta-btn cta-small">Agendar Sesión Gratis</a>
+                <button class="burger-menu" id="burger-menu" aria-label="Abrir menú">
+                    <span class="burger-bar"></span>
+                    <span class="burger-bar"></span>
+                    <span class="burger-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==========================================
+             HERO SECTION (IMPACTO PRINCIPAL)
+             ========================================== -->
+        <section class="hero" id="home">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span>
+                        <span>Growth Marketing Científico e Ingeniería Web</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        BerryGood <span class="text-gradient">Agencia</span>
+                    </h1>
+                    <div class="hero-slogan">
+                        "Lo que imaginas, lo hacemos <span class="slogan-highlight">BerryGood</span>"
+                    </div>
+                    
+                    <p class="hero-description">
+                        Transformamos negocios en máquinas de crecimiento digital, impulsándolos hacia la dirección donde avanza el mundo. Somos <strong>BerryGood Agencia</strong>, un equipo global que combina automatización inteligente, ingeniería web de alta gama, contenidos dinámicos y consultoría basada en datos. Aplicamos la metodología <strong>Lean Startup</strong> e <strong>hipotetización científica</strong> para que tu marca crezca de forma validada, escalable y sin depender del azar.
+                        <span class="hero-tagline">No adivinamos: hipotetizamos, medimos y escalamos lo que funciona.</span>
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#contact" class="cta-btn cta-primary">
+                            Hablemos hoy <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+                        <a href="#cases" class="cta-btn cta-secondary">
+                            <i class="fa-solid fa-chart-pie"></i> Ver Casos de Éxito
+                        </a>
+                    </div>
+                    
+                    <div class="hero-trust">
+                        <div class="trust-item">
+                            <i class="fa-solid fa-robot"></i>
+                            <span>Automatización Inteligente</span>
+                        </div>
+                        <div class="trust-item">
+                            <i class="fa-solid fa-code"></i>
+                            <span>Ingeniería y Presencia Digital</span>
+                        </div>
+                        <div class="trust-item">
+                            <i class="fa-solid fa-microscope"></i>
+                            <span>Growth Marketing Científico</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-graphics">
+                    <!-- Dashboard Premium 3D Rotativo -->
+                    <div class="dashboard-mockup" id="dashboard-mockup">
+                        <div class="dashboard-header">
+                            <div class="window-controls">
+                                <span class="dot-red"></span>
+                                <span class="dot-yellow"></span>
+                                <span class="dot-green"></span>
+                            </div>
+                            <span class="dashboard-url">berrygood.agencia/growth-analytics</span>
+                        </div>
+                        <div class="dashboard-body">
+                            <div class="dashboard-grid-top">
+                                <div class="metric-card shadow-strawberry">
+                                    <span class="metric-title">Costo de Adquisición (CAC)</span>
+                                    <span class="metric-value">-34% <span class="badge-growth"><i class="fa-solid fa-arrow-trend-down"></i> Optimizado</span></span>
+                                    <div class="sparkline-container">
+                                        <svg class="sparkline" viewBox="0 0 100 30">
+                                            <path d="M0,5 Q15,25 30,10 T60,20 T90,5 T100,2" fill="none" stroke="url(#berry-glow)" stroke-width="2"/>
+                                            <defs>
+                                                <linearGradient id="berry-glow" x1="0" y1="0" x2="1" y2="0">
+                                                    <stop offset="0%" stop-color="#f43f5e" />
+                                                    <stop offset="100%" stop-color="#db2777" />
+                                                </linearGradient>
+                                            </defs>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="metric-card">
+                                    <span class="metric-title">Leads Calificados (MQL)</span>
+                                    <span class="metric-value">1,480 <span class="badge-growth growth-cyan"><i class="fa-solid fa-arrow-trend-up"></i> +42%</span></span>
+                                    <div class="progress-bar-container">
+                                        <div class="progress-bar" style="width: 83%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="dashboard-main-chart">
+                                <div class="chart-header">
+                                    <span>Sinergia de Datos (Growth Hacking)</span>
+                                    <span class="chart-legend"><span class="legend-dot"></span> Experimento Activo</span>
+                                </div>
+                                <div class="chart-bars">
+                                    <div class="chart-bar-col">
+                                        <div class="bar-fill" style="height: 35%;"></div>
+                                        <span class="bar-label">Test A</span>
+                                    </div>
+                                    <div class="chart-bar-col">
+                                        <div class="bar-fill" style="height: 55%;"></div>
+                                        <span class="bar-label">Test B</span>
+                                    </div>
+                                    <div class="chart-bar-col">
+                                        <div class="bar-fill" style="height: 45%;"></div>
+                                        <span class="bar-label">Test C</span>
+                                    </div>
+                                    <div class="chart-bar-col">
+                                        <div class="bar-fill bar-accent" style="height: 90%;">
+                                            <div class="bar-glow"></div>
+                                        </div>
+                                        <span class="bar-label">Ganador</span>
+                                    </div>
+                                </div>
+                                <div class="dashboard-footer-metric">
+                                    <span>Tasa de Conversión Promedio: <strong>8.7%</strong></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             CINTA DE TEXTO DESPLAZABLE Y2K (MARQUEE)
+             ========================================== -->
+        <div class="marquee-ribbon">
+            <div class="marquee-track">
+                <div class="marquee-content">
+                    <span class="marquee-item">✦ LO QUE PUEDES SOÑAR, LO HACEMOS <span>BERRYGOOD</span></span>
+                    <span class="marquee-item">✦ TRANSFORMAMOS TU NEGOCIO HACIA LA DIRECCIÓN DEL MUNDO</span>
+                    <span class="marquee-item">✦ EXPERIMENTACIÓN LEAN</span>
+                    <span class="marquee-item">✦ INGENIERÍA DIGITAL DE ALTA GAMA</span>
+                    <span class="marquee-item">✦ APRENDIZAJE VALIDADO</span>
+                    
+                    <!-- Duplicado para loop sin cortes -->
+                    <span class="marquee-item">✦ LO QUE PUEDES SOÑAR, LO HACEMOS <span>BERRYGOOD</span></span>
+                    <span class="marquee-item">✦ TRANSFORMAMOS TU NEGOCIO HACIA LA DIRECCIÓN DEL MUNDO</span>
+                    <span class="marquee-item">✦ EXPERIMENTACIÓN LEAN</span>
+                    <span class="marquee-item">✦ INGENIERÍA DIGITAL DE ALTA GAMA</span>
+                    <span class="marquee-item">✦ APRENDIZAJE VALIDADO</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================================
+             SECCIÓN MARCAS (SOCIAL PROOF)
+             ========================================== -->
+        <section class="brands-section">
+            <div class="container">
+                <span class="brands-title">EMPRESAS QUE CRECEN CIENTÍFICAMENTE CON NUESTRAS SINERGIAS</span>
+                <div class="brands-grid">
+                    <div class="brand-item"><i class="fa-solid fa-cubes"></i> TechCorp</div>
+                    <div class="brand-item"><i class="fa-solid fa-feather"></i> InnovateMX</div>
+                    <div class="brand-item"><i class="fa-solid fa-shield-heart"></i> MedicSalud</div>
+                    <div class="brand-item"><i class="fa-solid fa-compass"></i> WayFinder</div>
+                    <div class="brand-item"><i class="fa-solid fa-code"></i> CodeSphere</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECCIÓN SERVICIOS (PRODUCTOS Y SERVICIOS)
+             ========================================== -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">PORTAFOLIO DE CRECIMIENTO</span>
+                    <h2 class="section-title">Nuestros productos y servicios</h2>
+                    <p class="section-subtitle">
+                        Nos destacamos en la automatización de marketing como fundamento para la generación de flujos de compra, también generamos reconocimiento, consideración, acción y la viralización de una idea, producto o servicio, acompañando la estrategia con pautas óptimas para bajar las tasas de adquisición y sostenimiento de clientes. Por último, generamos activos digitales basados en posicionamiento SEO que mejoran el recordamiento de la marca.
+                    </p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Conexiones Láser SVG (Solo visible en Desktop) -->
+                    <svg class="services-connections-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+                        <defs>
+                            <linearGradient id="laserGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#06b6d4" />
+                                <stop offset="100%" stop-color="#10b981" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Lasers que conectan las esquinas con el centro (50,50) -->
+                        <path d="M 25 25 Q 35 45 50 50" class="laser-beam beam-tl" />
+                        <path d="M 75 25 Q 65 45 50 50" class="laser-beam beam-tr" />
+                        <path d="M 25 75 Q 35 55 50 50" class="laser-beam beam-bl" />
+                        <path d="M 75 75 Q 65 55 50 50" class="laser-beam beam-br" />
+                    </svg>
+
+                    <!-- Reactor de Crecimiento Validado (Núcleo Lean) -->
+                    <div class="services-diamond-center">
+                        <div class="reactor-container">
+                            <div class="reactor-ring ring-outer"></div>
+                            <div class="reactor-ring ring-inner"></div>
+                            <div class="reactor-core">
+                                <div class="reactor-content">
+                                    <span class="reactor-tag">NÚCLEO LEAN</span>
+                                    <h3>CRECIMIENTO VALIDADO</h3>
+                                    <span class="reactor-sub">Fórmula Científica</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Servicio 1: Automatización -->
+                    <div class="service-card" style="--card-color: #f43f5e;">
+                        <img src="assets/mascot_automation.png" alt="Mascota Automatización" class="service-mascot-img">
+                        <h3>Automatización</h3>
+                        <div class="service-bars">
+                            <span class="bar-y"></span>
+                            <span class="bar-g"></span>
+                            <span class="bar-b"></span>
+                            <span class="bar-r"></span>
+                        </div>
+                        <p class="service-text">
+                            Permite desarrollar procesos empresariales y de marketing digital de forma integral, apoyados en herramientas y software que automatizan tareas durante la ejecución de campañas donde el contacto con el cliente potencial es clave.
+                        </p>
+                        <a href="#contact" class="service-pill-btn"><i class="fa-solid fa-hand"></i> Ver más</a>
+                    </div>
+                    
+                    <!-- Servicio 2: Contenidos Digitales -->
+                    <div class="service-card" style="--card-color: #db2777;">
+                        <img src="assets/mascot_contents.png" alt="Mascota Contenidos Digitales" class="service-mascot-img">
+                        <h3>Contenidos digitales</h3>
+                        <div class="service-bars">
+                            <span class="bar-y"></span>
+                            <span class="bar-g"></span>
+                            <span class="bar-b"></span>
+                            <span class="bar-r"></span>
+                        </div>
+                        <p class="service-text">
+                            Creamos estrategias para ayudar a nuestros clientes a alcanzar sus objetivos empresariales, generando contenido y experiencias digitales que afiancen las audiencias, aumentando la reputación online de la marca y posicionándola en el mercado.
+                        </p>
+                        <a href="#contact" class="service-pill-btn"><i class="fa-solid fa-hand"></i> Ver más</a>
+                    </div>
+                    
+                    <!-- Servicio 3: Ingeniería Web -->
+                    <div class="service-card" style="--card-color: #db2777;">
+                        <img src="assets/mascot_web.png" alt="Mascota Ingeniería Web" class="service-mascot-img">
+                        <h3>Ingeniería Web</h3>
+                        <div class="service-bars">
+                            <span class="bar-y"></span>
+                            <span class="bar-g"></span>
+                            <span class="bar-b"></span>
+                            <span class="bar-r"></span>
+                        </div>
+                        <p class="service-text">
+                            Realizamos el desarrollo de páginas web, asesorando a nuestros clientes desde la creación del concepto visual, hasta el desarrollo y mantenimiento de la página web.
+                        </p>
+                        <a href="#contact" class="service-pill-btn"><i class="fa-solid fa-hand"></i> Ver más</a>
+                    </div>
+                    
+                    <!-- Servicio 4: Consultoría -->
+                    <div class="service-card" style="--card-color: #9333ea;">
+                        <img src="assets/mascot_consulting.png" alt="Mascota Consultoría y Acompañamiento" class="service-mascot-img">
+                        <h3>Consultoría</h3>
+                        <div class="service-bars">
+                            <span class="bar-y"></span>
+                            <span class="bar-g"></span>
+                            <span class="bar-b"></span>
+                            <span class="bar-r"></span>
+                        </div>
+                        <p class="service-text">
+                            Mediante la observación y análisis de métricas de los activos digitales, acompañamos en la generación de aprendizajes, toma de decisiones y crecimiento de la marca.
+                        </p>
+                        <a href="#contact" class="service-pill-btn"><i class="fa-solid fa-hand"></i> Ver más</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECCIÓN METODOLOGÍA (SCIENTIFIC ADVERTISING & GROWTH)
+             ========================================== -->
+        <section class="process" id="methodology">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">EL CORAZÓN DE NUESTRO TRABAJO</span>
+                    <h2 class="section-title">De cero a un negocio digital que crece solo</h2>
+                    <p class="section-subtitle">No adivinamos. Construimos, probamos y automatizamos hasta que funciona.</p>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-grid">
+                        <div class="timeline-step">
+                            <div class="step-num">01</div>
+                            <div class="step-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                            <h4>Diagnóstico y Estrategia</h4>
+                            <p>Entendemos tu negocio desde adentro. Analizamos tu mercado, tu competencia y tu cliente ideal para diseñar la ruta digital exacta que necesitas — antes de invertir un peso.</p>
+                            <span class="step-time">Ruta Estratégica</span>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-num">02</div>
+                            <div class="step-icon"><i class="fa-solid fa-code"></i></div>
+                            <h4>Construcción Digital</h4>
+                            <p>Creamos tu presencia desde cero: web, contenido, identidad digital y los sistemas que necesitas para operar. Todo conectado, todo con propósito.</p>
+                            <span class="step-time">Desarrollo e Identidad</span>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-num">03</div>
+                            <div class="step-icon"><i class="fa-solid fa-flask"></i></div>
+                            <h4>Activación y Experimentación</h4>
+                            <p>Lanzamos campañas, embudos y pruebas A/B controladas para descubrir qué convierte en tu mercado real. Cada decisión tiene datos detrás, no suposiciones.</p>
+                            <span class="step-time">Pruebas A/B y Tráfico</span>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-num">04</div>
+                            <div class="step-icon"><i class="fa-solid fa-robot"></i></div>
+                            <h4>Automatización y Escala</h4>
+                            <p>Integramos IA, agentes y flujos automatizados para que tu negocio capture clientes 24/7 sin depender de ti. Escalamos lo que funciona, eliminamos lo que no.</p>
+                            <span class="step-time">IA e Integración Total</span>
+                        </div>
+                        <div class="timeline-step">
+                            <div class="step-num">05</div>
+                            <div class="step-icon"><i class="fa-solid fa-crown"></i></div>
+                            <h4>Consolidación y Dominio</h4>
+                            <p>Optimizamos continuamente cada proceso de tu negocio, consolidamos tu marca como el referente indiscutible de tu industria y construimos una presencia digital que no solo compite: domina.</p>
+                            <span class="step-time">Liderazgo de Mercado</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECCIÓN EEAT - NUESTRO EQUIPO (EL FACTOR BERRYGOOD)
+             ========================================== -->
+        <section class="benefits" id="team">
+            <div class="container">
+                <!-- Grid superior: Manifiesto y Beneficios de Respaldo -->
+                <div class="benefits-container" style="margin-bottom: 50px;">
+                    <div class="benefits-content">
+                        <span class="section-tag">EL FACTOR BERRYGOOD</span>
+                        <h2 class="section-title">No somos una agencia genérica ni un equipo de avatares</h2>
+                        <p class="section-description" style="margin-bottom: 0;">
+                            Somos ingenieros, estrategas y growth hackers que combinan tecnología, datos y creatividad para transformar negocios de verdad. Cada estrategia que diseñamos está respaldada por experiencia real, metodología científica y resultados medibles — no por promesas vacías.
+                        </p>
+                    </div>
+                    
+                    <div class="benefit-list">
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fa-solid fa-briefcase"></i></div>
+                            <div>
+                                <h4>Experiencia que se nota</h4>
+                                <p>Más de 8 años transformando negocios digitalmente, desde startups hasta empresas consolidadas, en múltiples industrias y mercados.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div>
+                                <h4>Certificaciones que respaldan</h4>
+                                <p>Google Cloud, metodologías ágiles, SEO avanzado y automatización comercial — herramientas que dominamos para que tú crezcas más rápido.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-icon"><i class="fa-solid fa-microchip"></i></div>
+                            <div>
+                                <h4>Tecnología de punta</h4>
+                                <p>Arquitecturas cloud, integraciones con IA, agentes inteligentes y sistemas automatizados diseñados a medida para tu negocio.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grid inferior: Tarjetas del Equipo de Co-Fundadores -->
+                <div class="team-grid">
+                    <!-- Andrés Lázaro -->
+                    <div class="stat-card team-card shadow-strawberry">
+                        <div class="team-header">
+                            <div class="author-avatar bg-gradient-strawberry" style="width: 65px; height: 65px; font-size: 1.6rem; font-weight: 800;">AL</div>
+                            <div>
+                                <h3>Ing. Andrés Lázaro</h3>
+                                <span class="team-role">Co-Fundador & Director de Growth e Ingeniería</span>
+                            </div>
+                        </div>
+                        <p class="team-text">
+                            Especialista en automatizaciones comerciales, analítica de datos avanzada y desarrollo de software. Lidera el diseño de arquitecturas cloud robustas y sistemas automatizados de crecimiento.
+                        </p>
+                        <div class="team-footer">
+                            <span class="team-email"><i class="fa-solid fa-envelope"></i> andres.lazaro@berrygood.agencia</span>
+                            <a href="https://co.linkedin.com/company/berrygood-agencia" target="_blank" class="team-linkedin"><i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Yeferson Acosta -->
+                    <div class="stat-card team-card shadow-strawberry">
+                        <div class="team-header">
+                            <div class="author-avatar bg-gradient-cyan" style="width: 65px; height: 65px; font-size: 1.6rem; font-weight: 800;">YA</div>
+                            <div>
+                                <h3>Yeferson Acosta</h3>
+                                <span class="team-role">Co-Fundador & Director de Innovación y Tecnología</span>
+                            </div>
+                        </div>
+                        <p class="team-text">
+                            Especialista en desarrollo web de alta gama, metodologías ágiles e innovación constante. Lidera el diseño tecnológico y los procesos de transformación digital que modernizan negocios.
+                        </p>
+                        <div class="team-footer">
+                            <span class="team-email"><i class="fa-solid fa-envelope"></i> yeferson.acosta@berrygood.agencia</span>
+                            <a href="https://co.linkedin.com/company/berrygood-agencia" target="_blank" class="team-linkedin"><i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Alexander Cañón -->
+                    <div class="stat-card team-card shadow-strawberry">
+                        <div class="team-header">
+                            <div class="author-avatar bg-gradient-purple" style="width: 65px; height: 65px; font-size: 1.6rem; font-weight: 800;">AC</div>
+                            <div>
+                                <h3>Alexander Cañón</h3>
+                                <span class="team-role">Co-Fundador & Director de Operaciones y Ciberseguridad</span>
+                            </div>
+                        </div>
+                        <p class="team-text">
+                            Especialista en ciberseguridad, gestión de proyectos (Project Manager) y marketing estratégico. Asegura la integridad técnica, seguridad robusta y escala de cada proyecto.
+                        </p>
+                        <div class="team-footer">
+                            <span class="team-email"><i class="fa-solid fa-envelope"></i> alexander.canon@berrygood.agencia</span>
+                            <a href="https://co.linkedin.com/company/berrygood-agencia" target="_blank" class="team-linkedin"><i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             TESTIMONIOS & CASO DE ÉXITO
+             ========================================== -->
+        <section class="cases" id="cases">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">CASOS DE ESTUDIO</span>
+                    <h2 class="section-title">Casos Reales con Resultados Científicos</h2>
+                    <p class="section-subtitle">Conoce cómo aplicamos la hipotetización y la automatización para bajar radicalmente las pérdidas y escalar la rentabilidad.</p>
+                </div>
+                
+                <div class="cases-showcase shadow-strawberry">
+                    <div class="case-info">
+                        <span class="case-tag">CLÍNICA ODONTOLÓGICA BOGOTÁ • HEALTH</span>
+                        <h3>Cómo Dentisalud Bogotá incrementó un 320% sus citas médicas</h3>
+                        <p class="case-description">
+                            Implementamos una landing page súper optimizada enfocada en la conversión, conectamos un widget inteligente de Google Business para cargar reseñas de 5 estrellas en caliente y creamos un bot de WhatsApp conectado al CRM que confirma y agenda citas al instante.
+                        </p>
+                        
+                        <div class="case-highlights">
+                            <div class="high-item">
+                                <span class="high-val text-gradient">+47%</span>
+                                <span class="high-lbl">Conversión Web</span>
+                            </div>
+                            <div class="high-item">
+                                <span class="high-val text-gradient">-34%</span>
+                                <span class="high-lbl">Costo de Adquisición (CAC)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="case-testimonial-box">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Antes de BerryGood, gastábamos millones en anuncios sin saber de dónde venían los clientes. Hoy, no solo aparecemos de primeros en Bogotá de forma orgánica, sino que el bot automatizado atiende y agenda a los pacientes mientras dormimos. La inversión se pagó sola en el primer mes."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar bg-gradient-strawberry">DL</div>
+                            <div>
+                                <span class="author-name">Dr. Lázaro</span>
+                                <span class="author-role">Director Clínico, Bogotá</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             SECCIÓN PREGUNTAS FRECUENTES (FAQ)
+             ========================================== -->
+        <section class="faq" id="faq">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">PREGUNTAS FRECUENTES</span>
+                    <h2 class="section-title">Despeja tus Dudas</h2>
+                    <p class="section-subtitle">Queremos que te sientas 100% seguro antes de iniciar tu transformación digital.</p>
+                </div>
+                
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>¿Cuánto tiempo toma ver resultados con la estrategia SEO?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>El SEO es una estrategia a mediano plazo. Por lo general, nuestros clientes comienzan a experimentar un aumento sostenido en el tráfico orgánico local de Bogotá y mejores posiciones en palabras clave competitivas entre las semanas 8 y 12. No obstante, las mejoras técnicas de velocidad y UX dan frutos de conversión desde el primer día.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>¿Tengo control y propiedad sobre los desarrollos?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>¡Absolutamente! En BerryGood Agencia creemos en la propiedad del cliente. Una vez completado el proyecto y liquidados los montos, te entregamos acceso total, dominios, hosting y base de datos. No te atamos con mensualidades forzosas.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>¿Cómo funciona el bot de automatización de WhatsApp?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>El bot se conecta de forma oficial a la API de WhatsApp Cloud. Se entrena con la información exacta de tus servicios y precios. Cuando entra un prospecto interesado, el bot califica la intención de compra, le da respuestas precisas, le pide sus datos y, si está calificado, lo asigna al pipeline de tu CRM local notificándote de inmediato.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             FORMULARIO DE CONTACTO / CAPTACIÓN
+             ========================================== -->
+        <section class="contact" id="contact">
+            <div class="container contact-container">
+                <div class="contact-info-block">
+                    <span class="section-tag">AGENDA TU CITA COMERCIAL</span>
+                    <h2 class="section-title">¿Listo para Acelerar tu Negocio en Bogotá?</h2>
+                    <p class="section-description">
+                        Agenda una sesión de consultoría estratégica virtual de 30 minutos sin ningún costo ni compromiso. Analizaremos tu web y te diremos exactamente cómo superar a tu competidor.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div>
+                                <h4>Respuesta Veloz</h4>
+                                <p>Te respondemos en menos de 2 horas en horario comercial.</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-paper-plane"></i></div>
+                            <div>
+                                <h4>Escríbenos</h4>
+                                <p>contacto@berrygood.agencia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-box">
+                    <form class="premium-form" id="berry-contact-form">
+                        <div class="form-group">
+                            <label for="name">Tu Nombre completo</label>
+                            <input type="text" id="name" required placeholder="Ej: Andrés Lázaro">
+                        </div>
+                        
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="email">Email Corporativo</label>
+                                <input type="email" id="email" required placeholder="Ej: andres@clinica.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Teléfono / WhatsApp</label>
+                                <input type="tel" id="phone" required placeholder="Ej: 312 456 7890">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">¿Qué servicio te interesa priorizar?</label>
+                            <select id="service" required>
+                                <option value="" disabled selected>Selecciona una opción</option>
+                                <option value="web">Desarrollo Web & Tiendas Online</option>
+                                <option value="automation">Automatización e IA Comercial</option>
+                                <option value="seo">SEO y Posicionamiento Orgánico</option>
+                                <option value="pack">Pack Suite Completo (Todo en uno)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Cuéntanos un poco sobre tu negocio y tu sitio actual</label>
+                            <textarea id="message" rows="4" placeholder="Ej: Tengo un consultorio dental en Usaquén y quiero captar más pacientes orgánicos..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="cta-btn cta-primary form-submit-btn" id="form-submit-btn">
+                            Reservar Consultoría Gratis <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    
+                    <!-- Caja de Éxito Oculta (Nativa CSS/JS) -->
+                    <div class="form-success-box" id="form-success-box">
+                        <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                        <h3>¡BerryGood! Propuesta agendada</h3>
+                        <p>Hemos recibido tus datos con éxito. En menos de 2 horas nuestro director comercial se pondrá en contacto contigo vía WhatsApp para enviarte tu pre-auditoría SEO y agendar la llamada.</p>
+                        <button type="button" class="cta-btn cta-secondary" onclick="resetForm()">Volver a enviar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         FOOTER / PIE DE PÁGINA
+         ========================================== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col-brand">
+                <a href="#" class="logo">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <span class="logo-text">BerryGood <span class="logo-accent">Agencia</span></span>
+                </a>
+                <p class="brand-desc">
+                    Estrategias web premium, optimización SEO avanzada y automatización comercial con inteligencia artificial. Llevamos a las PYMEs de Colombia al siguiente nivel.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Servicios</h4>
+                <a href="#services">Desarrollo Web</a>
+                <a href="#services">Automatización de Procesos</a>
+                <a href="#services">SEO & Posicionamiento</a>
+                <a href="#services">Estrategias IA</a>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Empresa</h4>
+                <a href="#team">Sobre el Equipo</a>
+                <a href="#methodology">Metodología</a>
+                <a href="#cases">Casos de Éxito</a>
+                <a href="#faq">Preguntas</a>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Contacto Bogotá</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Calle 93 # 12 - 45, Usaquén, Bogotá</p>
+                <p><i class="fa-solid fa-envelope"></i> contacto@berrygood.agencia</p>
+                <p><i class="fa-solid fa-phone"></i> +57 312 456 7890</p>
+                <p><i class="fa-solid fa-calendar-days"></i> Lun - Vie: 8:00 AM - 6:00 PM</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container bottom-container">
+                <span>© 2026 BerryGood Agencia. Todos los derechos reservados. Diseñado en Bogotá, Colombia.</span>
+                <div class="bottom-links">
+                    <a href="#">Términos y Condiciones</a>
+                    <a href="#">Privacidad de Datos</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Widget de WhatsApp Flotante con efecto de Pulso -->
+    <a href="https://api.whatsapp.com/send?phone=573124567890&text=Hola%20BerryGood%20Agencia,%20quiero%20agendar%20mi%20pre-auditoria%20gratuita" class="wa-floating-btn" target="_blank" aria-label="Chatear por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="wa-pulse"></span>
+    </a>
+
+    <!-- Archivo JS principal -->
+    <script src="index.js"></script>
+</body>
+</html>

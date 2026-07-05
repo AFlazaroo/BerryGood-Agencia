@@ -1,0 +1,21 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Variables de entorno (Contienen claves API privadas)
+.env
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Base de datos SQLite local
+*.db
+*.sqlite3
+
+# Archivos de Streamlit
+.streamlit/
